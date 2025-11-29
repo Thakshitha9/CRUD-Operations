@@ -1,0 +1,8 @@
+System.out.print("Enter user name: ");
+            String name = scan.nextLine().trim();
+
+            System.out.print("Enter user email: ");
+            String email = scan.nextLine().trim();
+
+            query = "INSERT INTO users (name, email) VALUES ('" + name + "', '" + email + "')";
+            stmt.executeUpdate(query);
